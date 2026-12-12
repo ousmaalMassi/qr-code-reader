@@ -26,7 +26,7 @@
     "vue-router": "4.3.0"
   },
   "devDependencies": {
-    "@capacitor/cli": "5.7.2",
+    "@capacitor/cli": "9.2.0",
     "@vitejs/plugin-legacy": "5.3.1",
     "@vitejs/plugin-vue": "5.0.4",
     "@vue/eslint-config-typescript": "^12.0.0",
